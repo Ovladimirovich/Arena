@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "arena": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Arena",
+      "options": {
+        "baseURL": "https://api.arena.ai/v1",
+        "apiKey": "{file:~/.arena/token}"
+      },
+      "models": {
+        "coding-router-preview": {
+          "name": "Arena Coding Router",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "attachment": true,
+          "tool_call": true,
+          "reasoning": false,
+          "variants": {
+            "low": { "disabled": true },
+            "medium": { "disabled": true },
+            "high": { "disabled": true }
+          },
+          "limit": {
+            "context": 1000000,
+            "output": 128000
+          }
+        }
+      }
+    }
+  }
+}

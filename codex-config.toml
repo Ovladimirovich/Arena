@@ -1,0 +1,13 @@
+model = "coding-router-preview"
+model_provider = "arena"
+model_catalog_json = "~/.arena/codex-models.json"
+
+[model_providers.arena]
+name = "Arena"
+base_url = "https://api.arena.ai/v1"
+wire_api = "responses"
+requires_openai_auth = false
+supports_websockets = false
+
+[model_providers.arena.auth]
+command = "~/.arena/claude-api-key-helper.sh"

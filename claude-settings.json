@@ -1,0 +1,35 @@
+{
+  "apiKeyHelper": "~/.arena/claude-api-key-helper.sh",
+  "env": {
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_AUTH_TOKEN": "",
+    "ANTHROPIC_BASE_URL": "https://api.arena.ai",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "",
+    "ANTHROPIC_DEFAULT_MODEL": "coding-router-preview",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "",
+    "ANTHROPIC_MODEL": "coding-router-preview",
+    "ANTHROPIC_SMALL_FAST_MODEL": "coding-router-preview",
+    "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT": "1",
+    "CLAUDE_CODE_MODEL_CAPABILITIES": "coding-router-preview=-effort",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "coding-router-preview",
+    "CLAUDE_CODE_USE_ANTHROPIC_AWS": "",
+    "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD": "",
+    "CLAUDE_CODE_USE_BEDROCK": "",
+    "CLAUDE_CODE_USE_FOUNDRY": "",
+    "CLAUDE_CODE_USE_GATEWAY": "",
+    "CLAUDE_CODE_USE_MANTLE": "",
+    "CLAUDE_CODE_USE_VERTEX": ""
+  },
+  "modelPicker": {
+    "options": [
+      {
+        "description": "Arena Coding Router",
+        "label": "Arena Coding Router",
+        "model": "coding-router-preview"
+      }
+    ],
+    "replaceBuiltInOptions": true
+  }
+}
