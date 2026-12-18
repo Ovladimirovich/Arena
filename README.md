@@ -1,6 +1,6 @@
 # Arena Router Setup
 
-Скрипт [`setup.sh`](setup.sh) подключает [Claude Code](https://claude.com/claude-code), [OpenCode](https://opencode.ai) и/или [Codex](https://github.com/openai/codex) к **Arena Router** — сервису маршрутизации моделей, — или отключает это подключение.
+Скрипт [`setup.sh`](setup.sh) подключает [Claude Code](https://claude.com/claude-code), [OpenCode](https://opencode.ai) и/или [Codex](https://github.com/openai/codex) к **Arena Router** — сервису маршрутизации моделей — или отключает это подключение.
 
 Скрипт **не** ставит npm-пакет `arenarouter` и не создаёт команду `arena`. Он редактирует конфиги самих инструментов.
 
@@ -68,7 +68,7 @@ curl -fsSL https://platform.arena.ai/setup.sh | ARENA_DEFAULT_MODEL=my-model bas
 - `~/.config/opencode/opencode.json` — конфиг OpenCode
 - `~/.codex/config.toml` — конфиг Codex
 
-После установки restart-ить уже открытые сессии Claude Code, OpenCode и Codex.
+После установки перезапустите уже открытые сессии Claude Code, OpenCode и Codex.
 
 ## Ручная настройка (примеры)
 
