@@ -1,0 +1,7 @@
+# Local credentials and Python test artifacts
+.env
+.env.*
+!.env.example
+.arena/
+__pycache__/
+*.py[cod]
